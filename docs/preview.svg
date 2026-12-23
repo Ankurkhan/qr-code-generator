@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#082f49"/><stop offset="1" stop-color="#0f172a"/>
+  </linearGradient></defs>
+  <rect width="1200" height="420" fill="url(#g)"/>
+  <circle cx="1050" cy="60" r="180" fill="#38bdf8" opacity="0.2"/>
+  <circle cx="120" cy="380" r="140" fill="#38bdf8" opacity="0.12"/>
+  <text x="80" y="150" font-size="72">📱</text>
+  <text x="80" y="235" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" fill="#f8fafc">QR Code Generator</text>
+  <text x="80" y="290" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#cbd5e1">Any link or text, turned into a downloadable QR code.</text>
+  <rect x="80" y="325" width="210" height="8" rx="4" fill="#38bdf8"/>
+  <text x="80" y="375" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#94a3b8">HTML · CSS · JavaScript</text>
+</svg>

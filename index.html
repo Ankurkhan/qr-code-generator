@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QR Code Generator</title><link rel="stylesheet" href="style.css"></head><body><main class="wrap">
+<span class="badge">📱 Daily Use Tool</span><h1>QR Code Generator</h1>
+<p class="sub">Turn any link or text into a QR code. Download it as a PNG and share anywhere.</p>
+<section class="card">
+  <label>Link or text
+    <textarea id="text" rows="3" placeholder="https://example.com or any text">https://github.com/Ankurkhan</textarea></label>
+  <div class="row">
+    <label>Size
+      <select id="size"><option value="256">Small</option><option value="512" selected>Medium</option><option value="1024">Large</option></select></label>
+    <label>Colour <input id="color" type="color" value="#0f172a"></label>
+    <label>Background <input id="bg" type="color" value="#ffffff"></label>
+  </div>
+  <div class="row">
+    <button id="generate">Generate QR</button>
+    <button id="download" class="secondary">⬇ Download PNG</button>
+  </div>
+  <p id="msg" class="muted"></p>
+  <div class="preview"><canvas id="canvas" width="512" height="512"></canvas></div>
+</section>
+<p class="muted small">Tip: Short links make cleaner QR codes that scan faster.</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="app.js"></script></body></html>
